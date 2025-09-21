@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bi///mer Squad Dijon</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- TailwindCSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CSS personnalisé -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-gray-900">
+  <!-- Navbar -->
+  <nav class="bg-black text-white px-4 md:px-6 py-4 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+      <a href="#accueil" class="text-lg md:text-xl font-bold tracking-wide flex items-center gap-2">
+      Bi///mer Squad Dijon
+      </a>
+      <ul class="hidden md:flex gap-6 text-sm">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#qui">Qui nous sommes</a></li>
+        <li><a href="#rasso">Nos Rasso</a></li>
+        <li><a href="#event">Événements</a></li>
+        <li><a href="#bfd">BFD</a></li>
+        <li><a href="#Notre Rasso BMW Dijon">Notre Rasso BMW Dijon</a></li>
+      </ul>
+      <button id="menuToggle" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg bg-white/10" aria-label="Ouvrir le menu">
+        ☰
+      </button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden px-2 pt-2 pb-3 space-y-1">
+      <a href="#accueil" class="block px-3 py-2 rounded">Accueil</a>
+      <a href="#qui" class="block px-3 py-2 rounded">Qui nous sommes</a>
+      <a href="#rasso" class="block px-3 py-2 rounded">Nos Rasso</a>
+      <a href="#event" class="block px-3 py-2 rounded">Événements</a>
+      <a href="#bfd" class="block px-3 py-2 rounded">BFD</a>
+      <a href="#NotreRassoBMWDijon" class="block px-3 py-2 rounded">Notre Rasso BMW Dijon</a>
+    </div>
+  </nav>
+
+  <!-- Accueil -->
+  <section id="accueil" class="py-16 px-4">
+    <div class="max-w-6xl w-full mx-auto">
+      <div class="slider rounded-2xl shadow-lg">
+        <div class="slide active">
+          <img src="assets/slide1.jpg" alt="BMW du Bi///mer Squad Dijon" class="w-full h-[50vh] md:h-[65vh] object-cover" />
+        </div>
+        <div class="slide"><img src="assets/slide2.jpg" alt="Rasso BMW" class="w-full h-[50vh] md:h-[65vh] object-cover" /></div>
+        <div class="slide"><img src="assets/slide3.jpg" alt="Cruise du groupe" class="w-full h-[50vh] md:h-[65vh] object-cover" /></div>
+        <button class="slider-btn prev" id="prevBtn">‹</button>
+        <button class="slider-btn next" id="nextBtn">›</button>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Qui nous sommes -->
+  <section id="qui" class="py-16 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-4">Qui nous sommes</h3>
+      <p>Présentation du groupe...</p>
+    </div>
+  </section>
+
+  <!-- Nos Rasso -->
+  <section id="rasso" class="py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-3xl font-bold text-center mb-8">Nos Rasso</h3>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+        <img src="assets/rasso1.jpg" class="w-full h-40 object-cover rounded-lg shadow" />
+        <img src="assets/rasso2.jpg" class="w-full h-40 object-cover rounded-lg shadow" />
+        <img src="assets/rasso3.jpg" class="w-full h-40 object-cover rounded-lg shadow" />
+        <img src="assets/rasso4.jpg" class="w-full h-40 object-cover rounded-lg shadow" />
+      </div>
+    </div>
+  </section>
+
+  <!-- BFD -->
+  <section id="bfd" class="py-16 px-4">
+    <div class="max-w-5xl mx-auto">
+      <h3 class="text-3xl font-bold text-center mb-6">BFD</h3>
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+        <img src="assets/bfd1.jpg" class="w-full h-48 object-cover rounded-xl shadow" />
+        <img src="assets/bfd2.jpg" class="w-full h-48 object-cover rounded-xl shadow" />
+        <img src="assets/bfd3.jpg" class="w-full h-48 object-cover rounded-xl shadow" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Notre Rasso BMW Dijon -->
+  <section id="Notre Rasso BMW Dijon" class="py-16 px-4">
+    <div class="max-w-5xl mx-auto">
+      <h3 class="text-3xl font-bold text-center mb-6">Notre Rasso BMW Dijon</h3>
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+        <img src="assets/bfd1.jpg" class="w-full h-48 object-cover rounded-xl shadow" />
+        <img src="assets/bfd2.jpg" class="w-full h-48 object-cover rounded-xl shadow" />
+        <img src="assets/bfd3.jpg" class="w-full h-48 object-cover rounded-xl shadow" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact 
+  <section id="contact" class="py-16 px-4">
+    <div class="max-w-3xl mx-auto">
+      <h3 class="text-3xl font-bold text-center mb-6">Contact</h3>
+      <form class="rounded-xl shadow p-6 space-y-4">
+        <input type="text" placeholder="Nom" class="w-full border rounded-lg px-3 py-2" />
+        <input type="email" placeholder="Email" class="w-full border rounded-lg px-3 py-2" />
+        <textarea rows="4" placeholder="Message" class="w-full border rounded-lg px-3 py-2"></textarea>
+        <button class="btn">Envoyer</button>
+      </form>
+    </div>
+  </section> -->
+
+  <!-- Footer -->
+  <footer class="bg-black text-white py-6 text-center">
+    <p>© 2025 Bi///mer Squad Dijon — Tous droits réservés</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
